@@ -8,11 +8,7 @@ Om man inte har en unik Actor behöver man ej göra denna inställning utan varj
 
 I ovan exempel har Actor 10 i Utmattning, vill man påverka detta med att fylla i t ex +/- (för att höja respektive sänka och därefter värdet man vill påverka det till), exempelvis +10 för att höja Utmattningen. Detta får genomslag på Actorn direkt.
 
+För att komma åt en Actors standard Tokeninställningar, klickar man på 
+
 ![{855921D2-7F83-4C9A-9B0E-CB88EC6E8203}](https://github.com/user-attachments/assets/431f48a2-91e6-455c-b32d-16b4c1316f04)
 
-
-
-
-
-**Resources**
-Display Bars
