@@ -6,7 +6,7 @@ Om man har en unik Actor är det viktigt att man har satt dess Token med **Linke
 
 Om man inte har en unik Actor behöver man ej göra denna inställning utan varje Token har själva sin egna Actor som håller dess värden, detta även om de är alla skapade från samma ursprungliga Actor. På detta sätt behöver man enbart ha en Actor per typ av motståndare, eller dra den direkt från en av de som finns i Kompendiet.
 
-I ovan exempel har Actor 10 i Utmattning, vill man påverka detta med att fylla i t ex +/- (för att höja)
+I ovan exempel har Actor 10 i Utmattning, vill man påverka detta med att fylla i t ex +/- (för att höja respektive sänka och därefter värdet man vill påverka det till), exempelvis +10 för att höja Utmattningen. Detta får genomslag på Actorn direkt.
 
 ![{855921D2-7F83-4C9A-9B0E-CB88EC6E8203}](https://github.com/user-attachments/assets/431f48a2-91e6-455c-b32d-16b4c1316f04)
 
